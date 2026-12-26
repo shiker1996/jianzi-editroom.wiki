@@ -31,3 +31,4 @@
 | [radar](radar) | 热点雷达当前流程契约 |
 | [social-card-ai-visual-generation](social-card-ai-visual-generation) | 社交卡 AI 视觉生成当前流程契约 |
 | [topic-scoring](topic-scoring) | 选题评分当前流程契约 |
+| [writing-skill-slots](writing-skill-slots) | 写作技能选择与执行 |
